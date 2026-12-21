@@ -71,11 +71,10 @@ My responsive portfolio site, built with HTML, CSS, and JavaScript, is deployed 
 
 ## Find me
 
-- 🌐 Portfolio: [manojpawar.vercel.app](https://manojpawar.vercel.app/)
-- 💼 LinkedIn: [pawar-manoj](https://www.linkedin.com/in/pawar-manoj/)
-- 🐦 X: [@manoj61806](https://x.com/manoj61806)
-- 📧 Email: [manojpawar.dev@gmail.com](mailto:manojpawar.dev@gmail.com)
-
+- 🌐 Portfolio: <a href="https://manojpawar.vercel.app/" target="_blank" rel="noopener noreferrer">manojpawar.vercel.app</a>
+- 💼 LinkedIn: <a href="https://www.linkedin.com/in/pawar-manoj/" target="_blank" rel="noopener noreferrer">pawar-manoj</a>
+- 🐦 X: <a href="https://x.com/manoj61806" target="_blank" rel="noopener noreferrer">@manoj61806</a>
+- 📧 Email: <a href="mailto:manojpawar.dev@gmail.com">manojpawar.dev@gmail.com</a>
 ---
 
 <div align="center">
