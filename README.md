@@ -71,7 +71,7 @@ My responsive portfolio site, built with HTML, CSS, and JavaScript, is deployed 
 
 ## Find me
 
-- 🌐 Portfolio: [manoj-9899.github.io/manojpawar](https://manoj-9899.github.io/manojpawar/)
+- 🌐 Portfolio: [manojpawar.vercel.app](https://manojpawar.vercel.app/)
 - 💼 LinkedIn: [pawar-manoj](https://www.linkedin.com/in/pawar-manoj/)
 - 🐦 X: [@manoj61806](https://x.com/manoj61806)
 - 📧 Email: [manojpawar.dev@gmail.com](mailto:manojpawar.dev@gmail.com)
